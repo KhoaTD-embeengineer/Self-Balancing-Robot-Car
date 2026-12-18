@@ -1,0 +1,2 @@
+../Core/Src/encoder.c:32:6:configMotorEncoder	1
+../Core/Src/encoder.c:50:6:Encoder_Update	4

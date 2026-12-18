@@ -1,0 +1,9 @@
+../Core/Src/motor.c:83:14:sanitize	16	static
+../Core/Src/motor.c:92:14:shape	48	static
+../Core/Src/motor.c:122:17:pct_to_compare	24	static
+../Core/Src/motor.c:134:13:write_bridge	32	static
+../Core/Src/motor.c:153:9:motor_init	16	static
+../Core/Src/motor.c:175:6:motor_set_wheel	24	static
+../Core/Src/motor.c:195:6:motor_set	16	static
+../Core/Src/motor.c:201:6:motor_stop	8	static
+../Core/Src/motor.c:206:6:motor_get	16	static
