@@ -1,0 +1,33 @@
+# STM32CubeIDE / Eclipse build output 
+Debug/
+Release/
+*.elf
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.list
+*.bin
+*.hex
+*.srec
+*.out
+
+# Eclipse workspace
+.metadata/
+RemoteSystemsTempFiles/
+.settings/
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+*.rar
+*.zip
+*.7z
+*.mp4
+*.mov
+*.avi
+*.mkv
