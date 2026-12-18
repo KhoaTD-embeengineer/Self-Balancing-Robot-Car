@@ -13,7 +13,6 @@ Video Demo: https://youtube.com/shorts/qsvtq7Uw2C8?si=vpXpmR4dJR6Ff1vx
 - [Build and Flash](#build-and-flash)
 - [Usage](#usage)
 - [Tunable Parameters](#tunable-parameters)
-- [Demo Videos](#demo-videos)
 
 ## Features
 
@@ -137,13 +136,3 @@ ANG=<angle*100> GY=<gyro Y*100> GZ=<gyro Z*100> VL=<left speed mm/s> VR=<right s
 | `BT_MAX_SPEED_MPS`, `BT_MAX_TURN_PCT` | `bluetooth.h` | Maximum speed and turn rate |
 
 PID tuning tip: raise `Kp` until the robot starts to oscillate, add `Kd` to damp the oscillation, and only then add a small `Ki`.
-
-## Demo Videos
-
-Videos are not stored in this repository (large files bloat it). Watch them here:
-
-| Content | Link |
-|---|---|
-| Self-balancing demo | *(coming soon)* |
-| Bluetooth control | *(coming soon)* |
-| Build process / PID tuning | *(coming soon)* |
