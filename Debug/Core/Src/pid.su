@@ -1,3 +1,0 @@
-../Core/Src/pid.c:12:6:PIDController_Reset	16	static
-../Core/Src/pid.c:22:6:PIDController_Init	40	static
-../Core/Src/pid.c:36:6:PIDController_Update	72	static
